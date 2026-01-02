@@ -1,0 +1,32 @@
+Browser (index.js)
+   |
+   |  HTTP request (fetch)
+   ↓
+Express Server (app.js)
+   |
+   |  response.json(...)
+   ↓
+Browser receives data
+
+
+
+
+
+
+Browser loads HTML
+↓
+DOMContentLoader fires
+↓
+fetch('/getAll') is sent
+↓
+Express receives request
+↓
+Express responds with json
+↓
+Browser receives json
+↓
+console.log(data)
+↓
+loadHTMLTable([]) renders empty table
+
+
